@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise -2</title>
+    <link rel="stylesheet" href="exercise_2_style.css">
+</head>
+<body>
+    <header>
+        <h2>Form Section</h2>
+    </header>
+    <hr>
+    <br>
+    <main>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>HTML form test</legend> 
+                <table>
+                    <tr>
+                        <td>
+                            <label for="fname">Name</label>
+                        </td>
+                        <td>
+                            <input type="text" id="fname" name="usr_name" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="faddress">Address</label>
+                        </td>
+                        <td>
+                            <input type="text" id="faddress" name="address" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="femail">Email</label>
+                        </td>
+                        <td>
+                            <input type="text" name="email" id="femail" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Gender</td>
+                        <td>
+                            <input type="radio" name="gender" id="male">
+                            <label for="male">Male</label>
+
+                            <input type="radio" id="female" name="gender">
+                            <label for="female">Female</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Hobbies</td>
+                        <td>
+                            <input type="checkbox" id="sports" name="sports">
+                            <label for="sports">Sports</label>
+
+                            <input type="checkbox" id="movies" name="movies">
+                            <label for="movies">Movies</label>
+
+                            <input type="checkbox" id="travelling" name="travelling">
+                            <label for="travelling">Travelling</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="country">Country</label>
+                        </td>
+                        <td>
+                            <select name="country" id="country">
+                                <option value="nepal" selected>Nepal</option>
+                                <option value="india">India</option>
+                                <option value="bhutan">Bhutan</option>
+                                <option value="bangladesh">Bangladesh</option>
+                                <option value="pakistan">Pakistan</option>
+                                <option value="maldives">Maldives</option>
+                                <option value="afghanistan">Afghanistan</option>
+                                <option value="china">China</option>
+                                <option value="usa">USA</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="msg">Message</label>
+                        </td>
+                        <td>
+                            <textarea name="message" id="msg"></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <button type="submit" class="btn">Submit</button>
+                            <button type="reset" class="btn">Reset</button>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>

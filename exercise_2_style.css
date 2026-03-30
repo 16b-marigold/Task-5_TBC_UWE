@@ -1,0 +1,40 @@
+h2 {
+    font-style: italic;
+}
+
+hr {
+    width: 900px;
+    border-color: rgb(247, 75, 75);
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 9px;
+    vertical-align: top;
+}
+
+label {
+    margin-right: 19px;
+    cursor: pointer;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.btn {
+    width: 90px;
+    border-radius: 3px;
+    margin-right: 16px;
+}
